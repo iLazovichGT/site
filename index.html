@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Учёт, верный В малом бизнесе · CRM и ERP</title>
-<meta name="description" content="Ирина · Архитектор учётных систем · ERP. Проектирую и разрабатываю онлайн-системы учёта для малого и среднего бизнеса: своя CRM — клиенты и заявки, сметы, документы, деньги и зарплата в одной системе, с телефона и компьютера.">
+<meta name="description" content="В малом — учёт для малого и среднего бизнеса. Ирина, архитектор учётных систем: проектирую и разрабатываю онлайн-системы учёта, CRM и ERP — клиенты и заявки, сметы, документы, деньги и зарплата в одной системе, с телефона и компьютера.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:site_name" content="Ирина · Архитектор учётных систем">
+<meta property="og:site_name" content="В малом · Ирина, архитектор учётных систем">
 <meta property="og:title" content="Учёт, верный В малом бизнесе · CRM и ERP">
-<meta property="og:description" content="Ирина · Архитектор учётных систем · ERP. Проектирую и разрабатываю онлайн-системы учёта для малого и среднего бизнеса: своя CRM — клиенты и заявки, сметы, документы, деньги и зарплата в одной системе, с телефона и компьютера.">
+<meta property="og:description" content="В малом — учёт для малого и среднего бизнеса. Ирина, архитектор учётных систем: проектирую и разрабатываю онлайн-системы учёта, CRM и ERP — клиенты и заявки, сметы, документы, деньги и зарплата в одной системе, с телефона и компьютера.">
 <meta property="og:url" content="https://vmalom.ru/">
 <meta property="og:image" content="https://vmalom.ru/img/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
@@ -21,6 +21,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=5">
 <link rel="preload" href="fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://vmalom.ru/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vmalom.ru/#site","url":"https://vmalom.ru/","name":"В малом","alternateName":["Вмалом","вмалом","vmalom","vmalom.ru","В малом бизнесе"],"inLanguage":"ru","publisher":{"@id":"https://vmalom.ru/#service"}},{"@type":"Person","@id":"https://vmalom.ru/#irina","name":"Ирина","jobTitle":"Архитектор учётных систем","description":"Архитектор учётных систем: проектирую и разрабатываю системы учёта, CRM и ERP для малого и среднего бизнеса.","knowsAbout":["архитектура учётных систем","ERP","CRM","автоматизация учёта","учёт в малом бизнесе","Google Таблицы","веб-приложения для бизнеса"],"url":"https://vmalom.ru/#obo-mne","worksFor":{"@id":"https://vmalom.ru/#service"},"sameAs":["https://t.me/iLazovich","https://vk.ru/vmalom"]},{"@type":"ProfessionalService","@id":"https://vmalom.ru/#service","name":"В малом","alternateName":["Вмалом","вмалом","vmalom","vmalom.ru","В малом бизнесе"],"slogan":"Учёт, верный В малом бизнесе","description":"Проектирование и разработка систем учёта для малого и среднего бизнеса: своя CRM и ERP — клиенты и заявки, сметы, документы, деньги и зарплата в одной системе.","url":"https://vmalom.ru/","image":"https://vmalom.ru/img/og.jpg","logo":"https://vmalom.ru/img/apple-touch-icon.png","founder":{"@id":"https://vmalom.ru/#irina"},"areaServed":{"@type":"Country","name":"Россия"},"knowsAbout":["CRM","ERP","архитектор учётных систем","учёт для малого бизнеса"],"sameAs":["https://t.me/iLazovich","https://vk.ru/vmalom"]}]}</script>
 <meta name="yandex-verification" content="816ec8802e7f06c2">
 <meta name="theme-color" content="#EEF5FB">
 <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);if(t==='dark')document.querySelector('meta[name=theme-color]').content='#08131F'})()</script>
@@ -436,6 +437,23 @@ button.tile:hover{transform:translateY(-2px)}
 .ddm i img,.bsub i img{display:block;width:26px;height:26px;border-radius:7px}.bsub i img{width:22px;height:22px;border-radius:6px}
 
 /* ===== тёмная тема (11.11): по настройке устройства или переключателем; выбор хранится в localStorage «theme» ===== */
+/* подсказки-«облачка» в «Обо мне»: «Архитектор учётных систем», «ERP» (11.11) */
+.about h2{position:relative}
+.tip{cursor:help;outline-offset:4px;
+  text-decoration:underline dotted var(--sky);text-decoration-thickness:2px;text-underline-offset:7px;transition:text-decoration-color .2s}
+.tip[aria-expanded="true"]{text-decoration-color:var(--pinkink)}
+.tipbox{position:absolute;left:0;top:calc(100% + 12px);z-index:30;width:min(560px,100%);padding:16px 20px;border-radius:20px;
+  font-size:16px;font-weight:400;line-height:1.55;color:var(--ink);letter-spacing:0;
+  border:2px solid transparent;background:linear-gradient(var(--pop),var(--pop)) padding-box,linear-gradient(135deg,var(--sky),var(--pink)) border-box;
+  box-shadow:0 18px 40px -14px rgba(11,34,54,.35);opacity:0;visibility:hidden;transform:translateY(-4px);
+  transition:opacity .2s,transform .2s,visibility 0s linear .2s}
+.tipbox b{font-weight:600}
+.tip[aria-expanded="true"]+.tipbox{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+@media (hover:hover){.tip:hover{text-decoration-color:var(--pinkink)}
+  .tip:hover+.tipbox,.tipbox:hover{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}}
+.erp:has(.tip:hover)+.tipbox,.erp:has(.tip[aria-expanded="true"])+.tipbox{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+@media (hover:none){.erp:has(.tip:hover)+.tipbox{opacity:0;visibility:hidden}.erp:has(.tip[aria-expanded="true"])+.tipbox{opacity:1;visibility:visible}}
+
 :root[data-theme="dark"]{
   --ink:#E6EEF5; --ink2:#C9D7E3; --muted:#A5B8C8; --soft:#8499AB; --pinkink:#F59CCB;
   --bg:#08131F; --glass:rgba(17,33,50,.58); --glass-hi:rgba(26,46,68,.62); --edge:rgba(255,255,255,.09); --hl:rgba(255,255,255,.06);
@@ -687,7 +705,7 @@ button.tile:hover{transform:translateY(-2px)}
         <span class="eyebrow gl">Обо мне</span>
         <h2 style="margin-top:14px">Ирина · <b>Архитектор учётных систем</b> <span class="erp">· ERP</span></h2>
         <p><b>Индивидуальный предприниматель.</b> Проектирую и&nbsp;разрабатываю онлайн-системы учёта уровня ERP для малого и&nbsp;среднего бизнеса: своя CRM, заказы и&nbsp;работы, документы, деньги и&nbsp;зарплата, сводки и&nbsp;дашборды&nbsp;— в&nbsp;одной системе, которая работает и&nbsp;на&nbsp;компьютере, и&nbsp;на&nbsp;телефоне. По&nbsp;образованию&nbsp;— прикладная математика, по&nbsp;профессии&nbsp;— инженер-программист. Несколько лет работала в&nbsp;компании «Газпром бурение» ведущим инженером-программистом: разработка приложений, создание и&nbsp;сопровождение баз данных, внедрение ERP. Мой подход&nbsp;— инженерный: сначала разбираю ваши бизнес-процессы и&nbsp;данные компании, потом проектирую систему.</p>
-        <div class="plats"><span>Я&nbsp;на&nbsp;площадках</span><div class="pgrid"><a class="btn sec" href="https://vk.ru/vmalom" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0077FF"/><text x="12" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="9.5" fill="#fff">VK</text></svg>ВКонтакте</a></div></div>
+        <div class="plats"><span>Я&nbsp;на&nbsp;площадках</span><div class="pgrid"><a class="btn sec" href="https://vk.ru/vmalom" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0077FF"/><text x="12" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="9.5" fill="#fff">VK</text></svg>ВКонтакте</a><a class="btn sec" href="#" data-avito><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#F2F4F7"/><circle cx="14.6" cy="14.6" r="4.1" fill="#00AAFF"/><circle cx="7.9" cy="15.6" r="2.3" fill="#97CF26"/><circle cx="15.2" cy="7.6" r="2" fill="#FF6163"/><circle cx="8.6" cy="8.6" r="3" fill="#A169F7"/></svg>Авито</a><a class="btn sec" href="https://profi.ru/profile/MaltsevaIY/" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0B2236"/><text x="12" y="16.3" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="12" fill="#fff">П</text></svg>Профи.ру</a><a class="btn sec" href="https://uslugi.yandex.ru/profile/IrinaArkhitektorUchyotnykhSistemErpUchyotDlyaMalogoBiznesa-3247781" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FC3F1D"/><text x="12" y="16.3" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="12" fill="#fff">Я</text></svg>Яндекс Услуги</a></div></div>
         <div class="hobby" id="podarok"><div class="shot hshot"><img src="img/podarok-igra.webp" alt="Моя игра «Охота на лис»: ходы, найденные лисы, время и лес с открытыми клетками" loading="lazy" width="560" height="667"></div><div class="htxt"><span>Моё увлечение</span><p>Люблю решать головоломки: в&nbsp;них, как и&nbsp;в&nbsp;моей работе, нужно по&nbsp;цифрам-подсказкам найти то, что спрятано. Написала свою игру&nbsp;— «Охоту на&nbsp;лис» по&nbsp;задаче из&nbsp;«Науки и&nbsp;жизни» 1985 года. Если вам тоже такое нравится&nbsp;— попробуйте.</p><div class="hbtns"><a class="btn sec" href="https://fox-hunt.github.io" target="_blank" rel="noopener">Играть в&nbsp;браузере</a><a class="btn sec" href="https://t.me/FoxHuntGameBot?startapp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2AABEE"/><path d="M5.4 11.8l11.3-4.4c.5-.2 1 .1.8.9l-1.9 9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-3 5.4-4.9c.2-.2 0-.3-.3-.1l-6.7 4.2-2.9-.9c-.6-.2-.6-.6.1-.8z" fill="#fff"/></svg>Играть в&nbsp;Telegram</a></div></div></div>
       </div>
     </div>
@@ -721,7 +739,7 @@ button.tile:hover{transform:translateY(-2px)}
   </section>
 </main>
 
-<footer><a href="./">Главная</a><a href="otdelka.html">Кейс «Отделка»</a><a href="perevozki.html">Кейс «Документооборот»</a><a href="./#obo-mne">Обо мне</a><a href="./#podarok">Головоломка</a><a href="https://vk.ru/vmalom" target="_blank" rel="noopener">ВКонтакте</a><a href="politika.html">Политика обработки данных</a><div class="req">ИП&nbsp;Мальцева Ирина Евгеньевна · ОГРНИП 309231530100060 от&nbsp;28.10.2009 · Работаю по&nbsp;договору, оплата на&nbsp;расчётный счёт</div><div class="motto"><img src="img/vmalom-znak.png?v=2" width="40" height="40" alt=""><span><b>vmalom.ru</b>&nbsp;— учёт, верный в&nbsp;малом бизнесе. А&nbsp;«верный в&nbsp;малом и&nbsp;во&nbsp;многом верен» (Лк 16:10)</span></div></footer>
+<footer><a href="./">Главная</a><a href="otdelka.html">Кейс «Отделка»</a><a href="perevozki.html">Кейс «Документооборот»</a><a href="./#obo-mne">Обо мне</a><a href="./#podarok">Головоломка</a><a href="https://vk.ru/vmalom" target="_blank" rel="noopener">ВКонтакте</a><a href="#" data-avito>Авито</a><a href="https://profi.ru/profile/MaltsevaIY/" target="_blank" rel="noopener">Профи.ру</a><a href="https://uslugi.yandex.ru/profile/IrinaArkhitektorUchyotnykhSistemErpUchyotDlyaMalogoBiznesa-3247781" target="_blank" rel="noopener">Яндекс Услуги</a><a href="politika.html">Политика обработки данных</a><div class="req">ИП&nbsp;Мальцева Ирина Евгеньевна · ОГРНИП 309231530100060 от&nbsp;28.10.2009 · Работаю по&nbsp;договору, оплата на&nbsp;расчётный счёт</div><div class="motto"><img src="img/vmalom-znak.png?v=2" width="40" height="40" alt=""><span><b>vmalom.ru</b>&nbsp;— учёт, верный в&nbsp;малом бизнесе. А&nbsp;«верный в&nbsp;малом и&nbsp;во&nbsp;многом верен» (Лк 16:10)</span></div></footer>
 <div class="modal" id="avm" hidden><div class="mbox gl" role="dialog" aria-modal="true" aria-labelledby="avmt"><button class="mx" type="button" aria-label="Закрыть">×</button><img src="img/avito-card.webp" alt="Обложка объявления: «Сведу то, что не сходится», Архитектор ERP" width="320" height="320"><h3 id="avmt">Как найти меня на&nbsp;Авито</h3><p>Ищите карточку с&nbsp;этой обложкой по&nbsp;запросу:</p><span class="btn sec mail">Разработка учётных систем, CRM и&nbsp;Google Таблиц</span><a class="btn pri" href="https://www.avito.ru/moskva/predlozheniya_uslug?q=%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D1%83%D1%87%D1%91%D1%82%D0%BD%D1%8B%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%2C%20CRM%20%D0%B8%20Google%20%D0%A2%D0%B0%D0%B1%D0%BB%D0%B8%D1%86" target="_blank" rel="noopener">Открыть поиск Авито</a><small>Запрос уже будет в&nbsp;строке поиска. Нажмите на&nbsp;него выше, чтобы скопировать.</small></div></div>
 <div class="cookiebar gl" id="cookiebar" hidden role="dialog" aria-label="Cookies"><p>Сайт использует файлы cookie и&nbsp;сервис Яндекс Метрика для анализа посещаемости. Подробнее&nbsp;— в <a href="politika.html">политике обработки данных</a>.</p><div class="cb-btns"><button class="btn pri" type="button" data-cookie="all">Хорошо</button><button class="btn sec" type="button" data-cookie="min">Только необходимые</button></div></div>
 <script>
@@ -742,6 +760,14 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual';var nv=
     if(mq.addEventListener)mq.addEventListener('change',sys);else if(mq.addListener)mq.addListener(sys);
   })();
   function nb(s){return s.replace(/(^|[\s(«])([а-яёА-ЯЁ]{1,2}) /g,'$1$2 ').replace(/ —/g,' —')}
+  // подсказки-«облачка»: нажатие открывает/закрывает, нажатие мимо и Esc — закрывают
+  var tips=document.querySelectorAll('.tip');
+  function tipsOff(x){tips.forEach(function(t){if(t!==x)t.setAttribute('aria-expanded','false')})}
+  tips.forEach(function(t){t.addEventListener('click',function(e){e.stopPropagation();tipsOff(t);
+    t.setAttribute('aria-expanded',t.getAttribute('aria-expanded')==='true'?'false':'true')});
+    t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t.click()}})});
+  document.addEventListener('click',function(e){if(!e.target.closest||!e.target.closest('.tipbox'))tipsOff()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')tipsOff()});
   // меню-бургер: закрыть по пункту и по нажатию мимо
   var bg=document.querySelector('.burger');
   document.querySelectorAll('.burger .drop a').forEach(function(a){a.addEventListener('click',function(){bg.open=false})});
